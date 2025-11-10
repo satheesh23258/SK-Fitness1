@@ -1,0 +1,226 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0px;
+    padding: 0px;
+    background: url('../image/back.png') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Left logo section */
+.left {
+    display: inline-block;
+    position: absolute;
+    left: 60px;
+    top: 20px;
+}
+
+.left img {
+    width: 80px;
+    left: 10px;
+    filter: invert(100%);
+}
+
+.left img:hover {
+    color: red;
+}
+
+.left div {
+    line-height: 20px;
+    font-size: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* Middle nav */
+.mid {
+    display: block;
+    width: 27%;
+    margin: 30px auto;
+}
+
+.navbar {
+    display: inline-block;
+}
+
+.navbar li {
+    display: inline-block;
+    font-size: 25px;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: white;
+    padding: 14px 8px;
+}
+
+.navbar li a:hover,
+.navbar li a.active {
+    text-decoration: underline;
+    color: red;
+    border-radius: 12px;
+}
+
+/* Right buttons */
+.right {
+    position: absolute;
+    right: 32px;
+    top: 20px;
+    display: inline-block;
+}
+
+.btn {
+    margin: 0px 9px;
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border: 2px solid gray;
+    border-radius: 25px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Form container */
+.container {
+   border: 2px solid white;
+   border-spacing: 20px;
+   margin: 75px 350px;
+   padding: 70px;
+   width: 48%;
+   border-radius: 15px;
+   opacity: 0.9;
+   background-color: rgba(0, 0, 0, 0.4);
+   color: white;
+}
+
+/* Input box */
+.form-group input {
+    text-align: center;
+    justify-content: center;
+    display: block;
+    width: 350px;
+    padding: 5px;
+    border: 2px solid black;
+    margin: 5px auto;
+    border-radius: 5px;
+    font-size: 25px;
+}
+
+input:hover {
+    border: 2px solid red;
+    color: white;
+    background-color: rgb(230, 176, 176);
+}   
+
+.container h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.container button {
+    display: block;
+    margin: 10px auto;
+    padding: 5px;
+    font-size: 20px;
+    border-radius: 10px;
+    width: 300px;
+    border: 2px solid black;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.container button:hover {
+    background-color: white;
+    color: black;
+}
+
+/* ✅ Responsive Design (Added Part) */
+@media (max-width: 1024px) {
+    .mid {
+        width: 60%;
+    }
+    .container {
+        width: 70%;
+        margin: 50px auto;
+        padding: 50px 30px;
+    }
+    .form-group input {
+        width: 80%;
+        font-size: 20px;
+    }
+    .container button {
+        width: 80%;
+    }
+}
+
+@media (max-width: 768px) {
+    .left {
+        position: static;
+        text-align: center;
+        margin-top: 10px;
+    }
+    .mid {
+        width: 80%;
+        margin: 20px auto;
+        text-align: center;
+    }
+    .navbar li {
+        display: block;
+        text-align: center;
+        margin: 10px 0;
+    }
+    .right {
+        position: static;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+    .btn {
+        font-size: 18px;
+        padding: 5px 12px;
+    }
+    .container {
+        width: 85%;
+        margin: 40px auto;
+        padding: 30px 15px;
+    }
+    .form-group input {
+        width: 100%;
+        font-size: 18px;
+    }
+    .container button {
+        width: 100%;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .left img {
+        width: 60px;
+    }
+    .navbar li a {
+        font-size: 18px;
+        padding: 10px;
+    }
+    .container {
+        width: 90%;
+        margin: 30px auto;
+        padding: 20px 10px;
+    }
+    .form-group input {
+        width: 100%;
+        font-size: 16px;
+    }
+    .container button {
+        width: 100%;
+        font-size: 16px;
+    }
+    .container h1 {
+        font-size: 28px;
+    }
+}
